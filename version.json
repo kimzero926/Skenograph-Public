@@ -1,13 +1,22 @@
 {
-  "license": {
-    "form": {
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSftnAYDPV7FcMRCGjGmPYxRK1QuavhgZM7ZBp3j3e_v3QBhSw/formResponse",
-      "fields": { "rid": "entry.962156734", "fp": "entry.2079543892", "ver": "entry.397096201", "kind": "entry.2097502032", "consent": "entry.1660710625", "email": "entry.1978017833" }
-    },
-    "tok": "https://raw.githubusercontent.com/kimzero926/Skenograph-Public/main/licenses/",
-    "revoked": [],
-    "grace_until": "",
-    "privacy": "https://github.com/kimzero926/Skenograph-Public/blob/main/PRIVACY.md",
-    "enforce": false
-  }
+    "license":  {
+                    "form":  {
+                                 "url":  "https://docs.google.com/forms/d/e/1FAIpQLSftnAYDPV7FcMRCGjGmPYxRK1QuavhgZM7ZBp3j3e_v3QBhSw/formResponse",
+                                 "fields":  {
+                                                "rid":  "entry.962156734",
+                                                "fp":  "entry.2079543892",
+                                                "ver":  "entry.397096201",
+                                                "kind":  "entry.2097502032",
+                                                "consent":  "entry.1660710625",
+                                                "email":  "entry.1978017833"
+                                            }
+                             },
+                    "tok":  "https://raw.githubusercontent.com/kimzero926/Skenograph-Public/main/licenses/",
+                    "grace_until":  "",
+                    "privacy":  "https://github.com/kimzero926/Skenograph-Public/blob/main/PRIVACY.md",
+                    "enforce":  false,
+                    "revoked":  [
+                                    "L261209-69597B"
+                                ]
+                }
 }
