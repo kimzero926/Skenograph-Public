@@ -14,7 +14,7 @@
                     "tok":  "https://raw.githubusercontent.com/kimzero926/Skenograph-Public/main/licenses/",
                     "grace_until":  "",
                     "privacy":  "https://github.com/kimzero926/Skenograph-Public/blob/main/PRIVACY.md",
-                    "enforce":  false,
+                    "enforce":  true,
                     "revoked":  [
                                     "L261209-69597B"
                                 ]
