@@ -18,5 +18,17 @@
                     "revoked":  [
                                     "L261209-69597B"
                                 ]
-                }
+                },
+    "standalone":  {
+                       "min":  "0.9.0",
+                       "latest":  "0.9.0",
+                       "date":  "2026-12-11",
+                       "msg":  "베타 0.9.0",
+                       "pkg":  {
+                                   "url":  "https://github.com/kimzero926/Skenograph-Public/releases/download/standalone-v0.9.0/lsv-0.9.0.bin",
+                                   "size":  76271136,
+                                   "sha256":  "e99bf45bb9d7bbed386e2220e3547af953be58cc03280aedad0d525bdfab91bf",
+                                   "sig":  "qhaD4g8yFfJSX/0xMDWUWPaRCjBSrgoSsZn7uHe93ixsYyWfKrt1g8tWYlzo9jfz9Rz7vq4OoW95lMYjXHxrqQ=="
+                               }
+                   }
 }
