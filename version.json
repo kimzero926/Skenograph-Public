@@ -20,15 +20,15 @@
                                 ]
                 },
     "standalone":  {
-                       "min":  "0.9.2",
-                       "latest":  "0.9.2",
-                       "date":  "2026-12-16",
-                       "msg":  "베타 0.9.2 — 지도가 멈추던 오류 자동 복구 · 라이선스 신청 창 고침 · 규모검토 단지 배치 등",
+                       "min":  "0.9.3",
+                       "latest":  "0.9.3",
+                       "date":  "2026-12-17",
+                       "msg":  "",
                        "pkg":  {
-                                   "url":  "https://github.com/kimzero926/Skenograph-Public/releases/download/standalone-v0.9.2/lsv-0.9.2.bin",
-                                   "size":  76578848,
-                                   "sha256":  "bc671d78ebf898f3564c5e80da1d35b2f4878498e6b6038904798f8e2b43559f",
-                                   "sig":  "B3XGDlqIx5V0rb8/LS7wbdH1e5JAeT2K+sGLbSvPytVj0BgOMHupB3fhMrszQ9v7gdrVICvXvXTE7OGoToYntQ=="
+                                   "url":  "https://github.com/kimzero926/Skenograph-Public/releases/download/standalone-v0.9.3/lsv-0.9.3.bin",
+                                   "size":  76603936,
+                                   "sha256":  "6581551964804385e45418b7a4adb532806758a7cb854babef9bd1309fe80353",
+                                   "sig":  "KDeeYp4Vf86tAqiMXGTo0gEWdoYkWylymo25bncJDdk6gnLkUZgk24UWHoyobQOueC94lEnL0zkvmoplL2Yspw=="
                                }
                    }
 }
