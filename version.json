@@ -16,7 +16,8 @@
                     "privacy":  "https://github.com/kimzero926/Skenograph-Public/blob/main/PRIVACY.md",
                     "enforce":  true,
                     "revoked":  [
-                                    "L261209-69597B"
+                                    "L261209-69597B",
+                                    "L261216-08C5DE"
                                 ]
                 },
     "standalone":  {
